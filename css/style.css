@@ -1202,6 +1202,24 @@ button {
   transform: translateY(-2px);
 }
 
+/* Card iOS: tom amarelado */
+.icon-card.card-ios {
+  background: linear-gradient(160deg, rgba(245, 158, 11, 0.14), rgba(8, 14, 22, 0.65) 70%);
+  border-color: rgba(245, 158, 11, 0.28);
+  filter: sepia(0.35) saturate(1.1);
+}
+
+.icon-card.card-ios .icon-card-sym,
+.icon-card.card-ios .icon-card-features li svg {
+  color: var(--amber);
+}
+
+.icon-card.card-ios:hover {
+  background: linear-gradient(160deg, rgba(245, 158, 11, 0.2), rgba(12, 19, 28, 0.85) 70%);
+  border-color: rgba(245, 158, 11, 0.5);
+  filter: sepia(0.25) saturate(1.1);
+}
+
 .badge-status {
   display: inline-flex;
   align-items: center;
