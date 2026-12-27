@@ -11,6 +11,9 @@
 > **Horário Permitido:** Assaltos de qualquer tipo (a jogadores, caixinhas, lojas, banco, joalheria e outros) só são permitidos das **00:00 às 06:00 no horário do jogo**.
 
 ### 1.1. Proporção Numérica e Início da Ação
+* **Proibido Chegar Atirando:** Vale para assaltos a jogadores, lojinhas, caixinhas e demais. O assaltante deve anunciar o assalto e dar tempo para quem estiver no local obedecer antes de qualquer disparo.
+* **Quando Pode Atirar:** Somente se a vítima reagir, tentar fugir ou desobedecer após o anúncio, ou se o assaltante for atacado.
+* **Punição:** 1ª vez, **Advertência**. Reincidência, **Prisão Administrativa**.
 * **Deflagração da Ação:** É permitido aos criminosos anunciar um assalto mesmo estando em número inferior ao grupo da vítima.
 * **Obrigatoriedade de Rendição:** Caso os assaltantes estejam em **maior número** que as vítimas abordadas, estas são obrigadas a acatar a rendição, sendo vedada qualquer tentativa de reação armada.
 * **Critério de Reação da Vítima:** A vítima só poderá reagir se estiver em **quantidade igual ou superior** ao total de assaltantes presentes no início da abordagem.

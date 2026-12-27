@@ -196,6 +196,9 @@ Identificada a presença não autorizada de terceiros, a organização poderá e
 
 ### 6.1. Assaltos
 * **Horário Permitido:** Assaltos de qualquer tipo (a jogadores, caixinhas, lojas, banco, joalheria e outros) só são permitidos das **00:00 às 06:00 no horário do jogo**.
+* **Proibido Chegar Atirando:** Vale para assaltos a jogadores, lojinhas, caixinhas e demais. O assaltante deve anunciar o assalto e dar tempo para quem estiver no local obedecer antes de qualquer disparo.
+* **Quando Pode Atirar:** Somente se a vítima reagir, tentar fugir ou desobedecer após o anúncio, ou se o assaltante for atacado.
+* **Punição:** 1ª vez, **Advertência**. Reincidência, **Prisão Administrativa**.
 * **Superioridade para Início:** Os assaltantes podem iniciar o roubo mesmo estando em inferioridade numérica frente à vítima.
 * **Direito de Reação da Vítima:** A vítima só poderá reagir se estiver em **quantidade igual ou superior** ao total de assaltantes presentes no início da abordagem.
 * **Superioridade dos Assaltantes:** Havendo mais assaltantes que vítimas, estas são obrigadas a se render, sendo vetada qualquer reação armada.
