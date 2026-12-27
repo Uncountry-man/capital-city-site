@@ -94,3 +94,12 @@ As punições serão aplicadas pela Administração de acordo com o histórico e
 
 ### 5.2. Soberania da Administração
 A Administração do servidor reserva-se a autonomia e a palavra final na resolução de conflitos, lacunas e casos omissos neste regulamento.
+
+### 5.3. Denúncia de Má-Fé
+* É proibido denunciar de má-fé, ou seja, abrir denúncia sabendo que ela está errada ou que o denunciado não cometeu a infração.
+* O denunciante de má-fé será punido conforme a gravidade e a reincidência, de **Advertência** até **Banimento Temporário**.
+* Erro honesto ou denúncia não comprovada, sem intenção de prejudicar, não é má-fé.
+
+### 5.4. Golpes Dentro e Fora do Jogo
+* **Golpes dentro do jogo:** São de responsabilidade do servidor. A Staff analisará as denúncias e punirá os responsáveis.
+* **Golpes fora do jogo:** A administração **não se responsabiliza** por golpes ou prejuízos em negociações feitas fora do jogo, inclusive com dinheiro real.

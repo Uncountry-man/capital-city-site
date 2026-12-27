@@ -60,6 +60,14 @@ Fuzis e submetralhadoras de grosso calibre (**M4 e MP5**) são expressamente pro
 * **Comando Geral Unificado:** O **BAEP** assume automaticamente a liderança tática e o gerenciamento da cena. Todas as demais corporações subordinam-se às determinações da equipe comandante.
 * **Evasão dos Criminosos:** Assim que os criminosos iniciarem a fuga do local, todas as corporações estão autorizadas a integrar o acompanhamento tático conjuntamente.
 
+### 4.1. Caixinhas, Lojas e Assaltos Comuns
+* **Atendimento:** Ao receber o alerta, a guarnição disponível mais próxima deve atender a ocorrência. Banco Central e Joalheria continuam tendo prioridade.
+* **Efetivo:** Vale o patrulhamento mínimo (2 agentes na viatura ou 2 motocicletas). É proibido atender sozinho.
+* **Chegada:** A guarnição deve verbalizar e dar voz de abordagem antes de disparar, salvo se for atacada primeiro.
+* **Reação e Reforço:** Aplicam-se as regras de proporção numérica, reação e reforço das Regras de Ações.
+* **Fuga:** Se os suspeitos fugirem, está liberado o acompanhamento com pedido de apoio.
+* **Comando:** A primeira guarnição no local conduz a cena. O comando do BAEP vale apenas para Banco e Joalheria.
+
 ---
 
 ## 5. Operações Oficiais em Comunidades / Favelas

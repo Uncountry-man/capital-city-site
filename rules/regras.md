@@ -185,6 +185,8 @@ Identificada a presença não autorizada de terceiros, a organização poderá e
 * É expressamente proibido transferir materiais para contas secundárias (*fakes*), porta-malas ou armários residenciais a fim de ludibriar limites de estoque.
 
 ### 5.6. Vedação Absoluta a Golpes (*Estelionato*)
+* **Golpes dentro do jogo:** São de responsabilidade do servidor. A Staff analisará as denúncias e punirá os responsáveis.
+* **Golpes fora do jogo:** A administração **não se responsabiliza** por golpes ou prejuízos em negociações feitas fora do jogo, inclusive com dinheiro real.
 * É estritamente vedada a prática de golpes envolvendo trocas, vendas de itens ou contratação de serviços dentro do servidor.
 * O recebedor do pagamento assume a obrigação de entregar integralmente a contraprestação combinada. Justificativas de arrependimento posterior não extinguem a punição.
 
@@ -193,6 +195,7 @@ Identificada a presença não autorizada de terceiros, a organização poderá e
 ## Seção 6 • Regras de Ações (Assaltos, Abordagens e Prisões)
 
 ### 6.1. Assaltos
+* **Horário Permitido:** Assaltos de qualquer tipo (a jogadores, caixinhas, lojas, banco, joalheria e outros) só são permitidos das **00:00 às 06:00 no horário do jogo**.
 * **Superioridade para Início:** Os assaltantes podem iniciar o roubo mesmo estando em inferioridade numérica frente à vítima.
 * **Direito de Reação da Vítima:** A vítima só poderá reagir se estiver em **quantidade igual ou superior** ao total de assaltantes presentes no início da abordagem.
 * **Superioridade dos Assaltantes:** Havendo mais assaltantes que vítimas, estas são obrigadas a se render, sendo vetada qualquer reação armada.
@@ -325,6 +328,14 @@ Fuzis e submetralhadoras de grosso calibre (**M4 e MP5**) são proibidos no patr
 * O **BAEP** assume a liderança tática e o gerenciamento da cena, devendo todas as demais corporações subordinar-se às suas ordens operacionais.
 * Concluída a fuga dos criminosos, todas as corporações estão aptas a participar do acompanhamento tático.
 
+#### Caixinhas, Lojas e Assaltos Comuns
+* **Atendimento:** Ao receber o alerta, a guarnição disponível mais próxima deve atender a ocorrência. Banco Central e Joalheria continuam tendo prioridade.
+* **Efetivo:** Vale o patrulhamento mínimo (2 agentes na viatura ou 2 motocicletas). É proibido atender sozinho.
+* **Chegada:** A guarnição deve verbalizar e dar voz de abordagem antes de disparar, salvo se for atacada primeiro.
+* **Reação e Reforço:** Aplicam-se as regras de proporção numérica, reação e reforço das Regras de Ações.
+* **Fuga:** Se os suspeitos fugirem, está liberado o acompanhamento com pedido de apoio.
+* **Comando:** A primeira guarnição no local conduz a cena. O comando do BAEP vale apenas para Banco e Joalheria.
+
 ### 8.10. Incursões em Favelas e Comunidades
 Para a deflagração de intervenções táticas em comunidades, exige-se o seguinte efetivo mínimo:
 * Presença confirmada de: **Líder + Sublíder + 8 Oficiais da corporação**.
@@ -365,6 +376,11 @@ A Administração individualizará as punições considerando a reincidência, o
 
 ### 10.2. Soberania da Administração
 A Administração do servidor goza de total autonomia e soberania para dirimir conflitos, solucionar lacunas e mediar situações atípicas não previstas expressamente neste texto, resguardando sempre a saúde e a integridade da comunidade de Roleplay.
+
+### 10.3. Denúncia de Má-Fé
+* É proibido denunciar de má-fé, ou seja, abrir denúncia sabendo que ela está errada ou que o denunciado não cometeu a infração.
+* O denunciante de má-fé será punido conforme a gravidade e a reincidência, de **Advertência** até **Banimento Temporário**.
+* Erro honesto ou denúncia não comprovada, sem intenção de prejudicar, não é má-fé.
 
 ---
 **Fim do Documento Oficial de Regras • Versão Formatada em Markdown**

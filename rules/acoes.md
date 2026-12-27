@@ -7,6 +7,9 @@
 
 ## 1. Assaltos a Jogadores e Grupos
 
+> [!IMPORTANT]
+> **Horário Permitido:** Assaltos de qualquer tipo (a jogadores, caixinhas, lojas, banco, joalheria e outros) só são permitidos das **00:00 às 06:00 no horário do jogo**.
+
 ### 1.1. Proporção Numérica e Início da Ação
 * **Deflagração da Ação:** É permitido aos criminosos anunciar um assalto mesmo estando em número inferior ao grupo da vítima.
 * **Obrigatoriedade de Rendição:** Caso os assaltantes estejam em **maior número** que as vítimas abordadas, estas são obrigadas a acatar a rendição, sendo vedada qualquer tentativa de reação armada.

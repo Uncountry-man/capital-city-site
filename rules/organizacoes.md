@@ -89,6 +89,8 @@ O mercado clandestino é distribuído entre organizações com atribuições esp
 
 ## 6. Proibição Absoluta de Golpes (*Estelionato*)
 
+* **Golpes dentro do jogo:** São de responsabilidade do servidor. A Staff analisará as denúncias e punirá os responsáveis.
+* **Golpes fora do jogo:** A administração **não se responsabiliza** por golpes ou prejuízos em negociações feitas fora do jogo, inclusive com dinheiro real.
 * É categoricamente proibida a aplicação de golpes em negociações, trocas de veículos ou prestações de serviços ilegais.
 * O jogador que receber qualquer quantia financeira tem o dever irrevogável de entregar integralmente a mercadoria ou cumprir o serviço avençado.
 * Arrependimentos posteriores, falta de insumos no momento ou justificativas OOC não isentam o infrator de ressarcimento e punição administrativa por conduta desleal.
