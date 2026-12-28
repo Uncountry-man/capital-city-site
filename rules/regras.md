@@ -40,6 +40,11 @@
 | **MF** | *Multi-Farm* | Proibido explorar rotas de coleta ou sistemas simultâneos de farm ilícito. Todos os registros são monitorados via logs. |
 | **DB** | *Drive-By* | Regulamentação de disparos embarcados. Proibido atirar de dentro do veículo como condutor (P1) e proibido alvejar jogadores a pé de dentro de qualquer veículo. |
 
+#### Punição por RDM
+* **1ª vez:** Ban Temporário de **3 dias**.
+* **2ª vez:** Ban Temporário de **7 dias**.
+* **3ª vez:** **Banimento Permanente**.
+
 ### 1.4. Regulamento de Disparos Embarcados (*Drive-By / DB*)
 * **Proibição Absoluta para o Motorista (P1):** É terminantemente proibido ao condutor (**P1**) de qualquer veículo (carros, motos, embarcações ou blindados) efetuar disparos de arma de fogo ou taser na condução. Para atirar, o condutor deve parar completamente o veículo e desembarcar.
 * **Disparos por Passageiros (P2 / P3 / P4):** Os passageiros estão autorizados a atirar de dentro do veículo exclusivamente durante acompanhamentos, perseguições ou confrontos armados contra outros veículos em movimento.
